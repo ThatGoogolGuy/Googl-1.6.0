@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "question": "What is your name?",
+      "answer": "My name is GooglBot!"
+    },
+    {
+      "question": "thanks!",
+      "answer": "You're welcome!"
+    },
+    {
+      "question": "Hi!",
+      "answer": "Hello!"
+    },
+    {
+      "question": "hi",
+      "answer": "hey"
+    },
+    {
+      "question": "Heya!",
+      "answer": "Hi!"
+    }
+  ]
+}
